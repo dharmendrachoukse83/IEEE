@@ -1,0 +1,9 @@
+Third-party libraries included in this website
+==============================================
+three.min.js           Three.js r160            MIT License (see LICENSE-three.txt)  https://threejs.org
+gsap.min.js            GSAP 3.13.0               GreenSock Standard License (free, incl. commercial use)  https://gsap.com/standard-license
+ScrollTrigger.min.js   GSAP ScrollTrigger 3.13.0 GreenSock Standard License
+SplitText.min.js       GSAP SplitText 3.13.0     GreenSock Standard License
+lottie_light.min.js    lottie-web 5.12.2         MIT License  https://github.com/airbnb/lottie-web
+swiper.bundle.js/.css  Swiper 11.2.10            MIT License  https://swiperjs.com
+                       (bundled into one file from the official ES-module source for this site)
